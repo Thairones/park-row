@@ -1,11 +1,11 @@
 /* Park Row Magazine — la barre de papier journal au survol, sur l'accueil.
-   Le dessin est en CSS (voir « Titre survolé » et « Survol du bouton » dans park-row.css) ;
+   Le dessin est en CSS (voir « Titre survolé » dans park-row.css) ;
    ce script anime les valeurs qui découpent les couches, et fait toujours aller chaque passage
    jusqu'au bout, même si la souris part ou revient en cours de route.
-   - Titres des articles et bouton du PDF : la barre remplit le titre / le bouton (le titre en machine à écrire
-     dessus) et reste tant que la souris est dessus, puis se dissipe vers la droite.
-   - Au doigt (téléphone, tablette), pas de survol : toucher un titre ou le bouton le remplit, puis la page s'ouvre.
-   Sans ce script, titres et bouton restent normaux. */
+   - Titres des articles : la barre remplit le titre (le titre en machine à écrire dessus) et reste tant
+     que la souris est dessus, puis se dissipe vers la droite. (Les boutons du PDF n'ont plus d'animation.)
+   - Au doigt (téléphone, tablette), pas de survol : toucher un titre le remplit, puis la page s'ouvre.
+   Sans ce script, les titres restent normaux. */
 (() => {
   'use strict';
   if (!(window.CSS && CSS.registerProperty && Element.prototype.animate)) return;
@@ -69,7 +69,7 @@
     ruler.remove();
   };
 
-  // Remplir / vider : même logique pour un titre (--edge / --tail) et pour le bouton (--in / --out).
+  // Remplir / vider un titre (--edge / --tail).
   // idle → filling → full → leaving → idle ; le remplissage va toujours au bout, puis la barre part si la souris est partie.
   const filler = (el, R, L) => {
     let state = 'idle', hovered = false;
@@ -110,10 +110,4 @@
     titles.forEach((el) => { el.classList.add('sweep-js'); filler(el, '--edge', '--tail'); });
   }
 
-  // Bouton du PDF
-  const btn = document.querySelector('.button--issue[data-label]');
-  if (btn) {
-    btn.classList.add('sweep-js');
-    filler(btn, '--in', '--out');
-  }
 })();
