@@ -1,6 +1,6 @@
 # Park Row Magazine
 
-Website of Park Row Magazine, a cinema magazine run by a group of friends. Live at https://parkrowmagazine.com, currently locked behind a password (`middleware.js` at the root; delete it to open the site to the public again).
+Website of Park Row Magazine, a cinema magazine run by a group of friends. Live at https://parkrowmagazine.com (public, no password).
 Static HTML/CSS, no framework, no build step. Site text is in English.
 
 ## Publishing
@@ -40,7 +40,7 @@ Static HTML/CSS, no framework, no build step. Site text is in English.
   `to-utopia` (Introduction: To Utopia, by the Park Row Editors), `to-the-cleared-walkway` (Zoey M. Hogan), `the-constellations` (Timothé Legrand-Hug), `we-still-bow-to-the-old-gods` (Jean-Luc Jacques), `cinema-without-a-world` (the Park Row Editors).
   The full versions of the home, Issues and Gallery from before the launch are in `archive/avant-lancement-2026-11-01/`.
 - Full order of Issue #1: Introduction: To Utopia; To The Cleared Walkway; The Constellations; We Still Bow to the Old Gods; Cinema Without a World; A Cold Approach to Phoenix; then "Miscellaneous": Anima of Animals.
-- The password lock is `middleware.js` at the root (a copy is kept in `archive/verrou-mot-de-passe/middleware.js`). Deleting the root copy opens the site to the public; copying it back re-locks the whole site (credentials live only in Vercel environment variables, never in the code).
+- The password lock is kept in `archive/verrou-mot-de-passe/middleware.js` (not active: the site is public). Copying it to the root re-locks the whole site (credentials live only in Vercel environment variables, never in the code).
 
 ## Gallery
 

@@ -837,6 +837,9 @@ body { position: relative; }
 }
 
 .roles li { white-space: nowrap; }
+/* la dernière ligne, incomplète, centrée : mêmes largeurs de colonne et mêmes écarts que la grille au-dessus */
+.roles--end { display: flex; justify-content: center; column-gap: 40px; margin-top: -34px; }   /* 40 px de marge au-dessus, moins 34 : l'écart de 6 px entre les lignes */
+.roles--end li { flex: 0 1 calc((100% - 80px) / 3); max-width: 270px; }
 
 /* La galerie : toutes les images des articles, en cases égales */
 /* Galerie rangée : le numéro, un sommaire de ses articles, puis une section par article */
@@ -943,6 +946,8 @@ body { position: relative; }
   .article h2 { font-size: 21px; }
   .tiles { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
   .roles { grid-template-columns: repeat(3, auto); margin-top: 60px; gap: 10px 14px; font-size: 3.1vw; line-height: 1.35; }
+  .roles--end { margin-top: -30px; column-gap: 14px; }
+  .roles--end li { flex: 0 0 calc((100% - 28px) / 3); max-width: none; }
   .minor { gap: 20px; }
   .minor ul { padding-left: 24px; }
 
