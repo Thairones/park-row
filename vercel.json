@@ -4,7 +4,19 @@
   "headers": [
     {
       "source": "/(.*)\\.(jpg|ttf)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/pdf/park-row-issue-1.pdf",
+      "destination": "/pdf/ParkRow_ToUtopia_Issue1.pdf",
+      "permanent": true
     }
   ]
 }

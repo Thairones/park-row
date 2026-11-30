@@ -19,6 +19,7 @@ Static HTML/CSS, no framework, no build step. Site text is in English.
 
 - `index.html` home, `issues.html` table of contents, `gallery.html` all images, `about.html`, `articles/*.html` one page per article.
 - `css/park-row.css` the only stylesheet. `js/intro.js` the "click to enter" street-sign intro on the home page.
+- `pdf/ParkRow_ToUtopia_Issue1.pdf` the full issue. `read.html` + `js/reader.js` show it page by page with PDF.js (`js/pdfjs/`, legacy 3.11.174), opened at `read.html?page=N`. `js/pdf-links.js` (home, Issues) sends phones/tablets and browsers without a PDF viewer to `read.html` instead of the raw PDF (Android would download it). When the PDF changes, check that the `#page=N` links in `issues.html` still point to each article's first page.
 - `fonts/`: Via Appia (PARK ROW / MAGAZINE title), Augustus (big section titles like ISSUES, GALLERY), Old Newspaper Types. Overpass and Special Elite come from Google Fonts.
 - `img/<article>/` the images of each article.
 
