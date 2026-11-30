@@ -8,7 +8,7 @@
   const viewer = navigator.pdfViewerEnabled;
   const noViewer = viewer === false || (viewer === undefined && /Android/i.test(navigator.userAgent));
   if (!touch && !noViewer) return;
-  document.querySelectorAll('a[href^="pdf/park-row-issue-1.pdf"]').forEach((a) => {
+  document.querySelectorAll('a[href^="pdf/ParkRow_ToUtopia_Issue1.pdf"]').forEach((a) => {
     const m = a.getAttribute('href').match(/#page=(\d+)/);
     a.setAttribute('href', 'read.html' + (m ? '?page=' + m[1] : ''));
   });

@@ -5,7 +5,7 @@
    le PDF est lu par morceaux (requêtes « Range »), sans tout télécharger d'abord. */
 (() => {
   'use strict';
-  const PDF = 'pdf/park-row-issue-1.pdf';
+  const PDF = 'pdf/ParkRow_ToUtopia_Issue1.pdf';
   const main = document.querySelector('.reader-pages');
   const status = main.querySelector('.reader-status');
   const count = document.querySelector('.reader-count');

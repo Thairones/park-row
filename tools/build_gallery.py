@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # dossier d
 # (numéro, rubrique, fichier, titre, auteur) — même ordre que la page Issues
 ISSUES = [
     ('Issue #1 : To Utopia', [
-        # Dans l'ordre du PDF du numéro (pdf/park-row-issue-1.pdf)
+        # Dans l'ordre du PDF du numéro (pdf/ParkRow_ToUtopia_Issue1.pdf)
         (None, 'articles/to-utopia.html', 'Introduction: To Utopia', 'The Park Row Editors'),
         (None, 'articles/to-the-cleared-walkway.html', 'The Cleared Walkway', 'Zoey M. Hogan'),
         (None, 'articles/the-constellations.html', 'The Constellations', 'Timothé Legrand-Hug'),
