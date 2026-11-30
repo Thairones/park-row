@@ -307,6 +307,7 @@ body { position: relative; }
   margin: 30px 0 0;
   font: 400 clamp(28px, 6vw, 44px)/1.2 'Special Elite', 'Courier New', monospace;
 }
+.issue-name--long { white-space: nowrap; font-size: clamp(18px, 5.6vw, 44px); }   /* « Park Row Issue #1 » (Issues) : sur une ligne, même sur un petit téléphone */
 .issue-name .button--pdf {
   margin: 0;
   padding: 10px 18px 8px;
