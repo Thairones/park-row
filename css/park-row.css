@@ -151,7 +151,7 @@ body { position: relative; }
   letter-spacing: .24em;
 }
 
-.nav a { padding: 0 2px; text-decoration: none; white-space: nowrap; }   /* « Additional Materials » ne se coupe pas en deux */
+.nav a { padding: 0 2px; text-decoration: none; white-space: nowrap; }
 
 /* Accueil : ISSUES pile au centre, sous MAGAZINE (ABOUT et GALLERY n'ont pas la même longueur,
    on ne centre donc pas le menu en bloc mais la rubrique du milieu) ; à gauche de chaque mot,
@@ -736,8 +736,6 @@ body { position: relative; }
   text-transform: uppercase;
   letter-spacing: .03em;
 }
-/* Titre long sur deux lignes (ADDITIONAL / MATERIALS) : plus petit, pour que ADDITIONAL tienne même sur un petit téléphone */
-.giant--two { font-size: clamp(30px, 10.4vw, 96px); line-height: 1.08; }
 /* Augustus n'a pas de crénage : le Y de GALLERY reste loin du R, on le rapproche à la main */
 .giant .kern-tight { margin-left: -.1em; }
 
@@ -942,15 +940,6 @@ body { position: relative; }
   .star { margin: 0 10px; }
   .masthead--compact .brand-name { font-size: 12.5vw; }
   .nav--inline .star { margin: 0 8px; }
-}
-/* Accueil, sur téléphone : « Additional Materials » sur deux lignes, dans sa colonne, pour que ISSUES reste pile sous MAGAZINE */
-@media (max-width: 800px) {
-  .nav:not(.nav--inline) a:last-child { white-space: normal; text-align: left; line-height: 1.35; }
-}
-/* Très petits téléphones : le menu, avec « Additional Materials », tient sur une ligne */
-@media (max-width: 380px) {
-  .nav, .nav--inline { font-size: 9.5px; letter-spacing: .12em; }
-  .star, .nav--inline .star { margin: 0 6px; }
   .page { padding-top: 82px; }
   .corner-logo { --logo-w: 84px; }
   .story-image, .frame--story { aspect-ratio: 16 / 9; }

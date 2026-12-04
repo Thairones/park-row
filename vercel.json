@@ -17,6 +17,11 @@
       "source": "/pdf/park-row-issue-1.pdf",
       "destination": "/pdf/ParkRow_ToUtopia_Issue1.pdf",
       "permanent": true
+    },
+    {
+      "source": "/additional-materials",
+      "destination": "/extra",
+      "permanent": true
     }
   ]
 }
