@@ -13,7 +13,7 @@ ISSUES = [
         (None, 'articles/cinema-without-a-world.html', 'Cinema Without a World', 'The Park Row Editors'),
         (None, 'articles/of-rhythm-and-repetition.html', 'Of Rhythm and Repetition', 'Paul V.P.'),
         (None, 'articles/a-cold-approach-to-phoenix.html', 'A Cold Approach to Phoenix', 'Chaz Mullis'),
-        ('Miscellaneous', 'articles/anima-of-animals.html', 'Anima of Animals', 'Aron Mishktar'),
+        ('Miscellaneous', 'articles/anima-of-animals.html', 'Anima of Animals', 'Aron Sejdiji'),
     ]),
 ]
 
