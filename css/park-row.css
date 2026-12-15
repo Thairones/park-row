@@ -328,6 +328,8 @@ body { position: relative; }
   overflow: hidden;
 }
 
+/* Extra : la même bande qu'Issues, avec une image plus grande (16:9 partout, l'image entière) */
+.stories--big .story-image { aspect-ratio: 16 / 9; }
 .story-image img {
   display: block;
   width: 100%;
@@ -461,6 +463,9 @@ body { position: relative; }
   text-transform: uppercase;
   letter-spacing: .02em;
 }
+
+/* Entretien : les questions (sans nom dans le PDF) en italique */
+.article .question { font-style: italic; }
 
 .article-dek {
   margin: 12px 0 0;
