@@ -330,6 +330,8 @@ body { position: relative; }
 
 /* Extra : la même bande qu'Issues, avec une image plus grande (16:9 partout, l'image entière) */
 .stories--big .story-image { aspect-ratio: 16 / 9; }
+/* Sans légende (image tirée du film dont parle l'article) : le titre garde la même distance à l'image qu'avec une légende */
+.story-image + .story-head { margin-top: 27px; }
 .story-image img {
   display: block;
   width: 100%;

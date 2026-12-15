@@ -30,7 +30,7 @@ Static HTML/CSS, no framework, no build step. Site text is in English.
 - Flat and minimal, like a professional printed magazine. No effects (shadows, gradients, glows), no borders or outlines around images, nothing that "looks AI-made".
 - Centering is checked to the pixel: the masthead, the big `.giant` titles between their double rules, ISSUES exactly under MAGAZINE. After any change near them, measure; don't eyeball it.
 - Home page = "stories" strips: wide image, title, author on the right, first lines, then a "....." link.
-- Captions name the film as `<em>Title</em> (year) by Director`. Nightgame stills have no caption, by request.
+- Captions name the film as `<em>Title</em> (year) by Director`. Exception, by request: a still from the film the piece itself is about (the article's or interview's subject) gets **no** caption naming that film, neither in the article nor on its thumbnail (e.g. Nightgame stills, the Encounters with Lupin thumbnail on Extra). Stills from other films keep their caption.
 - Speaker names in interviews and roundtables are bold: `<strong>Chaz Mullis:</strong>`.
 
 ## Current state (launch of Issue #1, Nov 2026)
