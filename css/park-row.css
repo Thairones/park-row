@@ -411,6 +411,19 @@ body { position: relative; }
   line-height: calc(22px * 1.25);
 }
 
+/* Bande avec une date (Extra) : le titre sur toute la largeur, la date au bout de sa dernière ligne, à droite
+   (à la ligne suivante s'il n'y a pas la place), le crédit dessous */
+.story-head--dated { display: block; }
+.story-head--dated .story-title { display: inline; }
+.story-head--dated .story-date { float: right; margin-left: 24px; position: relative; top: 2px; }   /* même ligne de base que le titre */
+.story-head--dated .story-credit { clear: both; padding-top: 4px; }
+.story-date {
+  margin: 0;
+  font: 400 14px/27.5px var(--sign);   /* même hauteur de ligne que le titre (22 px × 1,25) */
+  letter-spacing: .03em;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
 .story-credit {
   margin: 0;
   font: 400 12px/1.4 var(--sign);
