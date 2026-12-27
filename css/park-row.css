@@ -493,6 +493,12 @@ body { position: relative; }
   text-transform: uppercase;
   letter-spacing: .24em;
 }
+/* Sans sous-titre (The Fracture) : la signature un peu sous le titre, la traduction juste dessous, dans la même lettre, plus discrète */
+.article .article-title + .article-byline { margin: 18px 0 0; }
+.article .article-translator { margin: 6px 0 0; font-size: 12px; line-height: 1.6; text-transform: uppercase; letter-spacing: .24em; color: var(--ink-soft); }
+/* Fin d'article : la date à droite, en italique ; la source centrée, comme dans le PDF */
+.article .article-date { margin-top: 1.4em; text-align: right; font-style: italic; }
+.article .article-source { margin-top: 1.6em; text-align: center; font-size: .9em; color: var(--ink-soft); }
 
 /* Le texte courant des articles, en Times New Roman */
 .article p {
@@ -547,6 +553,8 @@ body { position: relative; }
 }
 
 .noteref { font-size: .7em; line-height: 0; }
+/* Appel de note sur un titre (The Fracture) : petit comme ceux du texte, en haut des capitales */
+.article-title .noteref { font-size: 13px; font-weight: 400; letter-spacing: 0; vertical-align: top; margin-left: 0; }
 .noteref a { text-decoration: none; }
 .noteref a:hover { text-decoration: underline; }
 
@@ -979,6 +987,11 @@ body { position: relative; }
   .article blockquote { margin: 18px 0; padding-left: 12px; }
   .fig { margin: 20px 0; }
   .article h2 { margin: 32px 0 12px; }
+  .article-title { font-size: 26px; }
+  .article-title .noteref { font-size: 11px; margin-left: 2px; }
+  /* Extra, l'entretien (titre très long) : titre plus petit sur téléphone ; la date suit sa hauteur de ligne */
+  .story-head--small .story-title { font-size: 18px; }
+  .story-head--small .story-date { line-height: 22.5px; top: 4px; }   /* titre des articles plus petit sur téléphone (32 px avant) */
   .story-lede { font-size: 14.5px; line-height: 1.45; }
   .stories { gap: 32px; margin-top: 28px; }
   .articles .by { display: block; margin: -10px 0 6px; line-height: 1.3; }
