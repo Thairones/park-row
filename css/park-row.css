@@ -553,6 +553,8 @@ body { position: relative; }
 }
 
 .noteref { font-size: .7em; line-height: 0; }
+/* Appel de note sur un titre (The Fracture) : petit comme ceux du texte, en haut des capitales */
+.article-title .noteref { font-size: 13px; font-weight: 400; letter-spacing: 0; vertical-align: top; margin-left: 0; }
 .noteref a { text-decoration: none; }
 .noteref a:hover { text-decoration: underline; }
 
@@ -985,7 +987,8 @@ body { position: relative; }
   .article blockquote { margin: 18px 0; padding-left: 12px; }
   .fig { margin: 20px 0; }
   .article h2 { margin: 32px 0 12px; }
-  .article-title { font-size: 26px; }   /* titre des articles plus petit sur téléphone (32 px avant) */
+  .article-title { font-size: 26px; }
+  .article-title .noteref { font-size: 11px; margin-left: 2px; }   /* titre des articles plus petit sur téléphone (32 px avant) */
   .story-lede { font-size: 14.5px; line-height: 1.45; }
   .stories { gap: 32px; margin-top: 28px; }
   .articles .by { display: block; margin: -10px 0 6px; line-height: 1.3; }
