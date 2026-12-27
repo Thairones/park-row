@@ -26,7 +26,7 @@ Static HTML/CSS, no framework, no build step. Site text is in English.
 ## Art direction (the editors care a lot about this)
 
 - Always dark: background `#121110`, text `#efe6d3`. There is no light mode.
-- Article text in Times New Roman. Interface and nav in Overpass. "PARK ROW" and "MAGAZINE" in Via Appia, uppercase.
+- Article text in Times New Roman. Articles read on the site itself (the Extra pieces: `<main class="article article--justify">`) have justified body text, hyphenated on phones only; Issues articles (read in the PDF) stay left-aligned. Interface and nav in Overpass. "PARK ROW" and "MAGAZINE" in Via Appia, uppercase.
 - Flat and minimal, like a professional printed magazine. No effects (shadows, gradients, glows), no borders or outlines around images, nothing that "looks AI-made".
 - Centering is checked to the pixel: the masthead, the big `.giant` titles between their double rules, ISSUES exactly under MAGAZINE. After any change near them, measure; don't eyeball it.
 - Story strips (Issues, Extra): wide image, caption, title, author on the right. No excerpt and no "....." link any more, by request: the image and the title are the links.

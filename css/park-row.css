@@ -500,6 +500,13 @@ body { position: relative; }
 .article .article-date { margin-top: 1.4em; text-align: right; font-style: italic; }
 .article .article-source { margin-top: 1.6em; text-align: center; font-size: .9em; color: var(--ink-soft); }
 
+/* Articles lus sur le site (Extra : The Fracture, l'entretien Lupin) : texte justifié, avec coupure des mots en fin de ligne
+   pour éviter les grands blancs, surtout sur téléphone. Titres, crédits, date, source et notes ne changent pas. */
+.article--justify > p:not([class]), .article--justify > p.question { text-align: justify; }
+@media (max-width: 600px) {
+  .article--justify > p:not([class]), .article--justify > p.question { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 6 3 2; }   /* colonne étroite : coupures (mots de 6 lettres ou plus) */
+}
+
 /* Le texte courant des articles, en Times New Roman */
 .article p {
   margin: 0 0 1.25em;
