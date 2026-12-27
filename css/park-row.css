@@ -988,7 +988,10 @@ body { position: relative; }
   .fig { margin: 20px 0; }
   .article h2 { margin: 32px 0 12px; }
   .article-title { font-size: 26px; }
-  .article-title .noteref { font-size: 11px; margin-left: 2px; }   /* titre des articles plus petit sur téléphone (32 px avant) */
+  .article-title .noteref { font-size: 11px; margin-left: 2px; }
+  /* Extra, l'entretien (titre très long) : titre plus petit sur téléphone ; la date suit sa hauteur de ligne */
+  .story-head--small .story-title { font-size: 18px; }
+  .story-head--small .story-date { line-height: 22.5px; top: 4px; }   /* titre des articles plus petit sur téléphone (32 px avant) */
   .story-lede { font-size: 14.5px; line-height: 1.45; }
   .stories { gap: 32px; margin-top: 28px; }
   .articles .by { display: block; margin: -10px 0 6px; line-height: 1.3; }
