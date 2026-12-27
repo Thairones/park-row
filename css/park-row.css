@@ -985,6 +985,7 @@ body { position: relative; }
   .article blockquote { margin: 18px 0; padding-left: 12px; }
   .fig { margin: 20px 0; }
   .article h2 { margin: 32px 0 12px; }
+  .article-title { font-size: 26px; }   /* titre des articles plus petit sur téléphone (32 px avant) */
   .story-lede { font-size: 14.5px; line-height: 1.45; }
   .stories { gap: 32px; margin-top: 28px; }
   .articles .by { display: block; margin: -10px 0 6px; line-height: 1.3; }
