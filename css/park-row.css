@@ -493,6 +493,12 @@ body { position: relative; }
   text-transform: uppercase;
   letter-spacing: .24em;
 }
+/* Sans sous-titre (The Fracture) : la signature un peu sous le titre, la traduction juste dessous, dans la même lettre, plus discrète */
+.article .article-title + .article-byline { margin: 18px 0 0; }
+.article .article-translator { margin: 6px 0 0; font-size: 12px; line-height: 1.6; text-transform: uppercase; letter-spacing: .24em; color: var(--ink-soft); }
+/* Fin d'article : la date à droite, en italique ; la source centrée, comme dans le PDF */
+.article .article-date { margin-top: 1.4em; text-align: right; font-style: italic; }
+.article .article-source { margin-top: 1.6em; text-align: center; font-size: .9em; color: var(--ink-soft); }
 
 /* Le texte courant des articles, en Times New Roman */
 .article p {
