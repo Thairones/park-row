@@ -31,6 +31,7 @@ Static HTML/CSS, no framework, no build step. Site text is in English.
 - Centering is checked to the pixel: the masthead, the big `.giant` titles between their double rules, ISSUES exactly under MAGAZINE. After any change near them, measure; don't eyeball it.
 - Story strips (Issues, Extra): wide image, caption, title, author on the right. No excerpt and no "....." link any more, by request: the image and the title are the links.
 - Captions name the film as `<em>Title</em> (year) by Director`. Exception, by request: a still from the film the piece itself is about (the article's or interview's subject) gets **no** caption naming that film, neither in the article nor on its thumbnail (e.g. Nightgame stills, the Encounters with Lupin thumbnail on Extra). Stills from other films keep their caption.
+- No image descriptions, by request: every photo has `alt=""` (phones show the alt text when you long-press an image). Story-strip image links carry the article title in `aria-label` instead. Only the home's intro sign and issue cover keep a short name.
 - Speaker names in interviews and roundtables are bold: `<strong>Chaz Mullis:</strong>`.
 
 ## Current state (launch of Issue #1, Nov 2026)
