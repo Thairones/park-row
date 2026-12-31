@@ -561,6 +561,10 @@ body { position: relative; }
 .article-title .noteref { font-size: 13px; font-weight: 400; letter-spacing: 0; vertical-align: top; margin-left: 0; }
 .noteref a { text-decoration: none; }
 .noteref a:hover { text-decoration: underline; }
+/* Retour depuis une note (↩) : le mot qui porte l'appel est surligné puis s'efface (js/note-highlight.js) */
+.note-hl, .noteref.note-hl-ref { animation: note-hl 2.6s ease-out forwards; border-radius: 0; }
+@keyframes note-hl { 0%, 45% { background: rgba(239, 230, 211, .4); } 100% { background: rgba(239, 230, 211, 0); } }
+@media (prefers-reduced-motion: reduce) { .note-hl { animation-duration: 3s; animation-timing-function: steps(1, end); } }
 
 .fig { margin: 32px 0; }
 /* arrivée depuis la galerie (article.html#img-3) : un peu d'air au-dessus de l'image */
