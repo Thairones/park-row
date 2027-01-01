@@ -411,13 +411,10 @@ body { position: relative; }
   line-height: calc(22px * 1.25);
 }
 
-/* Bande avec une date (Extra) : la date à gauche sous l'image, sur la ligne de la source (à droite) ;
-   le titre et le crédit dessous */
-.story-meta { display: flex; align-items: baseline; gap: 24px; margin: 6px 0 0; }
-.story-meta .story-source { margin: 0 0 0 auto; }
-.story-meta + .story-head { margin-top: 6px; }
+/* Bande avec une date (Extra) : le titre, le crédit dessous, puis la date sous le crédit, à gauche */
 .story-head--dated { display: block; }
 .story-head--dated .story-credit { padding-top: 4px; }
+.story-head--dated .story-date { padding-top: 2px; }
 .story-date {
   margin: 0;
   font: 400 13px/1.4 var(--sign);
