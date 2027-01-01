@@ -417,7 +417,7 @@ body { position: relative; }
 .story-head--dated .story-date { padding-top: 2px; }
 .story-date {
   margin: 0;
-  font: 400 13px/1.4 var(--sign);
+  font: 400 12px/1.4 var(--sign);
   letter-spacing: .03em;
   color: var(--ink-soft);
   white-space: nowrap;
